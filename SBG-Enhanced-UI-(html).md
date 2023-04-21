@@ -1,8 +1,4 @@
-
-
 <h1 align="center">SBG Enhanced UI</h1>
-
-
 
 <p align="center">Пользовательский скрипт, созданный для улучшения интерфейса игры <a href="https://3d.sytes.net" target="_blank">&nbsp;&nbsp;<img src="https://3d.sytes.net/icons/icon_64.png" width="16px" /> The Simplest Browser Geoloc</a></p>
 
@@ -63,9 +59,9 @@ https://www.youtube.com/embed/zrz7pwRhkXY
 
 В состав приложения также входит пользовательский скрипт [Custom UI](https://github.com/nicko-v/sbg-cui) от [@nicko-v](https://github.com/nicko-v)
 
-### Android
-
 ***
+
+### Android
 
 1. Установите один из браузеров: 
 [Яндекс Браузер](https://play.google.com/store/apps/details?id=com.yandex.browser) |
@@ -85,9 +81,9 @@ https://www.youtube.com/embed/zrz7pwRhkXY
 
 Обновление скрипта осуществляется нажатием на `Last updated` (`Обновлён`) в строке скрипта на вкладке `Installed Userscripts` (`Установленные скрипты`) либо выбором скрипта (чекбокс слева) и запуска команды `Trigger Update` (`Обновить выбранное`).
 
-### iOS
-
 ***
+
+### iOS
 
 1. Установить приложение [Userscripts](https://apps.apple.com/app/id1463298887)
 1. Установить приложение [Команды](https://apps.apple.com/app/id1462947752)
@@ -104,9 +100,9 @@ _Также файл можно скачать вручную по [ссылке
 
 Обновление скрипта осуществляется нажатием на кнопку обновления (иконка облака со стрелкой внутри) в расширении `Userscripts` либо с помощью ранее скачанной команды `Update SBG EUI`.
 
-### Desktop (Windows/Linux)
-
 ***
+
+### Desktop (Windows/Linux)
 
 1. Установите расширение Tampermonkey:
    * Для [Firefox](https://addons.mozilla.org/firefox/addon/tampermonkey/)
