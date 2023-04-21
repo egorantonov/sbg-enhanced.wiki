@@ -3,11 +3,11 @@
 <p align="center">Пользовательский скрипт, созданный для улучшения интерфейса игры <a href="https://3d.sytes.net" target="_blank">&nbsp;&nbsp;<img src="https://3d.sytes.net/icons/icon_64.png" width="16px" /> The Simplest Browser Geoloc</a></p>
 
 <p align="center"> 
-  <a href="#особенности">✅&nbsp;Особенности</a>&nbsp;&nbsp;&nbsp;
-  <a href="#скачать">⏬&nbsp;Скачать</a>&nbsp;&nbsp;&nbsp;
-  <a href="#что-нового">🆕&nbsp;Что&nbsp;нового</a>&nbsp;&nbsp;&nbsp;
-  <a href="#скриншоты">📱&nbsp;Скриншоты</a>&nbsp;&nbsp;&nbsp;
-  <a href="#как-установить">❓&nbsp;Как&nbsp;установить</a>
+  <a href="#особенности">✅&nbsp;Особенности</a> 
+  &nbsp;&nbsp;&nbsp;<a href="#скачать">⏬&nbsp;Скачать</a> 
+  &nbsp;&nbsp;&nbsp;<a href="#что-нового">🆕&nbsp;Что&nbsp;нового</a> 
+  &nbsp;&nbsp;&nbsp;<a href="#скриншоты">📱&nbsp;Скриншоты</a> 
+  &nbsp;&nbsp;&nbsp;<a href="#как-установить">❓&nbsp;Как&nbsp;установить</a>
 </p>
 
 <!-- <a href="#"><p align="end">Available in English <img src="https://kyber.gg/static/images/flags/gb.svg" width="16px" /></p></a> -->
