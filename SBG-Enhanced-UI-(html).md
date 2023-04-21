@@ -1,29 +1,41 @@
+
+
 <h1 align="center">SBG Enhanced UI</h1>
 
-<h4 align="center">Пользовательский скрипт, созданный для улучшения интерфейса игры <a href="https://3d.sytes.net" target="_blank"> <img src="https://3d.sytes.net/icons/icon_64.png" width="16px" /> The Simplest Browser Geoloc</a></h4>
 
-<p align="center">
-  <a href="#особенности">Особенности</a> •
-  <a href="#скачать">Скачать</a> •
-  <a href="#скриншоты">Скриншоты</a> •
-  <a href="#как-установить">Как установить</a> •
-  <a href="#что-нового">Что нового</a>
+
+<p align="center">Пользовательский скрипт, созданный для улучшения интерфейса игры <a href="https://3d.sytes.net" target="_blank">&nbsp;&nbsp;<img src="https://3d.sytes.net/icons/icon_64.png" width="16px" /> The Simplest Browser Geoloc</a></p>
+
+<p align="center"> 
+  <a href="#особенности">✅ Особенности</a>&nbsp;&nbsp;&nbsp;
+  <a href="#скачать">⏬ Скачать</a>&nbsp;&nbsp;&nbsp;
+  <a href="#что-нового">🆕 Что нового</a>&nbsp;&nbsp;&nbsp;
+  <a href="#скриншоты">📱 Скриншоты</a>&nbsp;&nbsp;&nbsp;
+  <a href="#как-установить">❓ Как установить</a>
 </p>
 
-## Особенности
+<!-- <a href="#"><p align="end">Available in English <img src="https://kyber.gg/static/images/flags/gb.svg" width="16px" /></p></a> -->
+
+<h2 align="center">Особенности</h2>
 
 * Тема Ingress: стили, кнопки, медальки
 * Интерактивные анимации
-* Высокий контраст (для яркого солнечного дня и *OLED экранов)
+* Высокий контраст: для яркого солнечного дня и экономии аккумулятора устройств с *OLED экраном
 * Настраиваемая прозрачность линий
 * Компактные слайдеры рисования, деплоя и атаки
 * Кнопка "Исследования" показывает прогресс охлаждения
 
-## Скачать
+<h2 align="center">Скачать</h2>
 
-[https://raw.githubusercontent.com/egorantonov/sbg-enhanced/master/index.js](https://raw.githubusercontent.com/egorantonov/sbg-enhanced/master/index.js)
+Скачать, установить и обновить скрипт можно в [разделе релизов](https://github.com/egorantonov/sbg-enhanced/releases/latest) или по прямой ссылке:
 
-## Скриншоты
+[https://github.com/egorantonov/sbg-enhanced/releases/latest/download/index.js](https://github.com/egorantonov/sbg-enhanced/releases/latest/download/index.js)
+
+<h2 align="center">Что нового</h2>
+
+[Список обновлений](https://github.com/egorantonov/sbg-enhanced/releases)
+
+<h2 align="center">Скриншоты</h2>
 
 * Тема Ingress
 
@@ -41,11 +53,78 @@ https://www.youtube.com/embed/zrz7pwRhkXY
 
 <img src="https://user-images.githubusercontent.com/16327320/233618862-a48d3076-7e4e-4cc6-af55-796a38210c29.png" width="240px" alt="Settings"/>
 
-## Как установить
+<h2 align="center">Как установить</h2>
 
-[TBD] 
-[CUI](https://telegra.ph/Instrukciya-po-ustanovke-SBG-CUI-04-21)
+### Android приложение (APK)
 
-## Что нового
+Скачайте и установите приложение Android от [@Elektroplayer](https://github.com/Elektroplayer):
 
-[Список обновлений](https://github.com/egorantonov/sbg-enhanced/releases)
+[app-release.apk](https://github.com/Elektroplayer/sbg-apk/releases/latest/download/app-release.apk)
+
+В состав приложения также входит пользовательский скрипт [Custom UI](https://github.com/nicko-v/sbg-cui) от [@nicko-v](https://github.com/nicko-v)
+
+### Android
+
+***
+
+1. Установите один из браузеров: 
+[Яндекс Браузер](https://play.google.com/store/apps/details?id=com.yandex.browser) |
+[Firefox](https://play.google.com/store/apps/details?id=org.mozilla.firefox) |
+[Kiwi](https://play.google.com/store/apps/details?id=com.kiwibrowser.browser)
+1. Установите расширение Tampermonkey:
+   * Для Firefox: `Настройки` > `Дополнения` > `Tampermonkey`
+   * Для Яндекс Браузер и Kiwi: установить расширение по [ссылке](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo )
+1. В списке каталога дополнений выдать Tampermonkey разрешение открывать файлы по ссылкам
+1. В браузере нажать на иконку плагина Tampermonkey и перейти в `Dashboard` (`Панель управления`)
+1. На открывшейся странице плагина перейти справа во вкладку `Utilities` (`Утилиты`)
+1. Внизу в поле `Import from URL` (`Импорт из URL`) вставить ссылку на скрипт <br/>
+  [`https://github.com/egorantonov/sbg-enhanced/releases/latest/download/index.js`](https://github.com/egorantonov/sbg-enhanced/releases/latest/download/index.js) <br/>
+  и нажать `Install` (`Установить`)
+1. После открытия окна с кодом скрипта повторно нажать `Install` (`Установить`). 
+1. Обновить страницу с игрой. Скрипт должен запуститься и внести изменения.
+
+Обновление скрипта осуществляется нажатием на `Last updated` (`Обновлён`) в строке скрипта на вкладке `Installed Userscripts` (`Установленные скрипты`) либо выбором скрипта (чекбокс слева) и запуска команды `Trigger Update` (`Обновить выбранное`).
+
+### iOS
+
+***
+
+1. Установить приложение [Userscripts](https://apps.apple.com/app/id1463298887)
+1. Установить приложение [Команды](https://apps.apple.com/app/id1462947752)
+1. В приложении **Файлы** создать папку `Userscripts` внутри `на iPhone`/`на iPad` (если ещё нет)
+1. В приложении **Userscripts** нужно выбрать эту папку (нажать на кнопку `Set Userscripts Directory`)
+1. Установить [команду скачивания скрипта](https://www.icloud.com/shortcuts/d59d07eaa0e04d3fa70aeaa70b61da32)
+1. Запустить скачанную команду `Update SBG EUI`, скачается скрипт и выведется сообщение (_Загружена версия Х.Х.Х_), файл _index.js_ должен появиться в папке Userscripts<br/>
+_Также файл можно скачать вручную по [ссылке](https://github.com/egorantonov/sbg-enhanced/releases/latest/download/index.js)_
+1. Открыть Safari, нажать кнопку `aA` в левой части адресной строки (или кнопку расширений в правой части). 
+Нажать `Управлять расширениями`, включить расширение Userscripts. 
+1. Повторно нажать `aA` в адресной строке, в этом меню появится пункт `Userscripts`. 
+Нажать на него и выдать постоянное разрешение на доступ к сайту.
+1. Обновить страницу с игрой. Скрипт должен запуститься и внести изменения.
+
+Обновление скрипта осуществляется нажатием на кнопку обновления (иконка облака со стрелкой внутри) в расширении `Userscripts` либо с помощью ранее скачанной команды `Update SBG EUI`.
+
+### Desktop (Windows/Linux)
+
+***
+
+1. Установите расширение Tampermonkey:
+   * Для [Firefox](https://addons.mozilla.org/firefox/addon/tampermonkey/)
+   * Для [Chromium браузеров](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo)
+1. В списке каталога дополнений выдать Tampermonkey разрешение открывать файлы по ссылкам
+1. В браузере нажать на иконку плагина Tampermonkey и перейти в `Dashboard` (`Панель управления`)
+1. На открывшейся странице плагина перейти справа во вкладку `Utilities` (`Утилиты`)
+1. Внизу в поле `Import from URL` (`Импорт из URL`) вставить ссылку на скрипт <br/>
+  [`https://github.com/egorantonov/sbg-enhanced/releases/latest/download/index.js`](https://github.com/egorantonov/sbg-enhanced/releases/latest/download/index.js) <br/>
+  и нажать `Install` (`Установить`)
+1. После открытия окна с кодом скрипта повторно нажать `Install` (`Установить`). 
+1. Обновить страницу с игрой. Скрипт должен запуститься и внести изменения.
+
+
+
+
+***
+
+
+> GitHub [@egorantonov](https://github.com/egorantonov) &nbsp;&middot;&nbsp;
+> Discord [EYEMVX#8650](https://discord.com/channels/@me)
