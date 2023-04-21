@@ -1,4 +1,6 @@
-Пользовательский скрипт, созданный для улучшения интерфейса игры  [The Simplest Browser Geoloc](https://3d.sytes.net/)
+# SBG Enhanced UI
+
+### Пользовательский скрипт, созданный для улучшения интерфейса игры  [The Simplest Browser Geoloc](https://3d.sytes.net/)
 
 [Особенности](#особенности) •
 [Скачать](#скачать) •
