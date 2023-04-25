@@ -14,6 +14,7 @@
 
 <h2 align="center">Features</h2>
 
+* Search and sort refs by name or distance
 * Ingress theme: styles, buttons, badges
 * Interactive animations
 * High contrast: for a bright sunny day and battery saving for *OLED screen devices
