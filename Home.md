@@ -5,7 +5,7 @@
 <p align="center"> 
   <a href="#особенности">✅&nbsp;Особенности</a> 
   &nbsp;&nbsp;&nbsp;<a href="#скачать">⏬&nbsp;Скачать</a> 
-  &nbsp;&nbsp;&nbsp;<a href="#что-нового">🆕&nbsp;Что&nbsp;нового</a> 
+  &nbsp;&nbsp;&nbsp;<a href="https://github.com/egorantonov/sbg-enhanced/releases/">🆕&nbsp;Что&nbsp;нового</a> 
   &nbsp;&nbsp;&nbsp;<a href="#скриншоты">📱&nbsp;Скриншоты</a> 
   &nbsp;&nbsp;&nbsp;<a href="#как-установить">❓&nbsp;Как&nbsp;установить</a>
 </p>
