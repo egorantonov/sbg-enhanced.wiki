@@ -1,6 +1,6 @@
 <h1 align="center"><img src="https://github.com/egorantonov/sbg-enhanced/raw/master/assets/script/64.png" width="32px" /> SBG Enhanced UI</h1>
 
-<p align="center">A custom script created to improve the interface of the game<a href="https://3d.sytes.net" target="_blank">&nbsp;&nbsp;<img src="https://3d.sytes.net/icons/icon_64.png" width="16px" /> The Simplest Browser Geoloc</a></p>
+<p align="center">A custom script created to improve the interface of <a href="https://3d.sytes.net" target="_blank">&nbsp;&nbsp;<img src="https://3d.sytes.net/icons/icon_64.png" width="16px" /> The Simplest Browser Geoloc</a> game</p> 
 
 <p align="center"> 
   <a href="#features">✅&nbsp;Features</a> 
