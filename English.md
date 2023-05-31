@@ -15,7 +15,8 @@
 <h2 align="center">Features</h2>
 
 * Search and sort refs by name or distance
-* Ingress theme: styles, buttons, badges
+* Custom themes: Ingress [REDACTED], Ingress Prime, Black & White
+* Export/import game and user script settings
 * Interactive animations
 * High contrast: for a bright sunny day and battery saving for *OLED screen devices
 * Adjustable line transparency
@@ -34,9 +35,17 @@ Download, install and update the script in the [releases section](https://github
 
 <h2 align="center">Screenshots</h2>
 
-* Ingress theme
+* Ingress [REDACTED] theme
 
 <img src="https://user-images.githubusercontent.com/16327320/230785245-8f01807d-c2ba-4e9c-9efb-c966cf694b12.png" width="240px" alt="Draw"/><img src="https://user-images.githubusercontent.com/16327320/230785249-a0123723-036b-44e4-9d77-7f53b698f3e7.png" width="240px" alt="Point"/><img src="https://user-images.githubusercontent.com/16327320/230785243-51f2a6e3-1c38-4f40-bdcd-d87bb6c917ee.png" width="240px" alt="Attack"/><img src="https://user-images.githubusercontent.com/16327320/230785241-d32f977d-f2fd-43fd-a45d-b09dc0e870da.png" width="240px" alt="Inventory"/>
+
+* Ingress Prime theme
+
+<img src="https://github.com/egorantonov/sbg-enhanced/assets/16327320/2817468d-3aa6-41ff-86f7-969a00037ba3" width="240px" /><img src="https://github.com/egorantonov/sbg-enhanced/assets/16327320/c736d736-5fc9-4a07-aa93-87d1577977c7" width="240px" />
+
+* Black & white theme:
+
+<img src="https://github.com/egorantonov/sbg-enhanced/assets/16327320/53f8c772-d34a-40f0-956b-a1f42f3730ae" width="240px" /><img src="https://github.com/egorantonov/sbg-enhanced/assets/16327320/4485d5f3-c61c-4d1f-b149-d4bf50fddc31" width="240px" />
 
 * High contrast
 
@@ -46,9 +55,10 @@ Download, install and update the script in the [releases section](https://github
 
 https://www.youtube.com/embed/zrz7pwRhkXY
 
-* Settuings: high contrast, lines opacity, animations, Ingress theme
+* Settings: high contrast, lines opacity, animations, custom themes, export/import
 
 <img src="https://user-images.githubusercontent.com/16327320/233618862-a48d3076-7e4e-4cc6-af55-796a38210c29.png" width="240px" alt="Settings"/>
+<img src="https://github.com/egorantonov/sbg-enhanced/assets/16327320/ad4ce453-5a9d-4525-abdc-0cd7ffeb6ba8" width="240px" alt="Settings"/>
 
 <h2 align="center">How to install</h2>
 
