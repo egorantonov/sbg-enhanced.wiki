@@ -1,5 +1,15 @@
 <h1 align="center"><img src="https://github.com/egorantonov/sbg-enhanced/raw/master/assets/script/64.png" width="32px" /> SBG Enhanced UI</h1>
 
+<p align="center">
+  <a href="https://github.com/egorantonov/sbg-enhanced/releases"><img src="https://img.shields.io/github/package-json/v/egorantonov/sbg-enhanced?color=20bb20&style=flat-square" /></a>
+  <a href="https://github.com/egorantonov/sbg-enhanced/releases"><img src="https://img.shields.io/github/v/release/egorantonov/sbg-enhanced?color=%2310dd10&include_prereleases&style=flat-square" /></a>
+  <a href="https://github.com/egorantonov/sbg-enhanced/releases"><img src="https://img.shields.io/github/release-date/egorantonov/sbg-enhanced?style=flat-square" /></a>
+  <a href="https://github.com/egorantonov/sbg-enhanced/releases"><img src="https://img.shields.io/github/downloads/egorantonov/sbg-enhanced/total?style=flat-square" /></a>
+  <a href="https://github.com/egorantonov/sbg-enhanced/releases"><img src="https://img.shields.io/github/downloads/egorantonov/sbg-enhanced/latest/total?style=flat-square" /></a>
+  <img src="https://img.shields.io/github/languages/top/egorantonov/sbg-enhanced?color=%23200bb20&style=flat-square" />  
+  <a href="https://3d.sytes.net"><img src="https://img.shields.io/website?label=3d.sytes.net&style=flat-square&url=https%3A%2F%2F3d.sytes.net" /></a>
+</p>
+
 <p align="center">Пользовательский скрипт, созданный для улучшения интерфейса игры <a href="https://3d.sytes.net" target="_blank">&nbsp;&nbsp;<img src="https://3d.sytes.net/icons/icon_64.png" width="16px" /> The Simplest Browser Geoloc</a></p>
 
 <p align="center"> 
@@ -31,6 +41,11 @@
 
 <h2 align="center">Что нового</h2>
 
+<a href="https://github.com/egorantonov/sbg-enhanced/releases">
+  <img src="https://img.shields.io/github/v/release/egorantonov/sbg-enhanced?color=%2320bb20&include_prereleases&style=for-the-badge" />
+  <img src="https://img.shields.io/github/release-date/egorantonov/sbg-enhanced?color=%2320bb20&style=for-the-badge" />
+</a>
+
 [Список обновлений](https://github.com/egorantonov/sbg-enhanced/releases)
 
 <h2 align="center">Скриншоты</h2>
@@ -57,8 +72,7 @@ https://www.youtube.com/embed/zrz7pwRhkXY
 
 * Настройки: высокий контраст, прозрачность линий, анимации, тема Ingress
 
-<img src="https://user-images.githubusercontent.com/16327320/233618862-a48d3076-7e4e-4cc6-af55-796a38210c29.png" width="240px" alt="Settings"/>
-<img src="https://github.com/egorantonov/sbg-enhanced/assets/16327320/ad4ce453-5a9d-4525-abdc-0cd7ffeb6ba8" width="240px" alt="Settings"/>
+<img src="https://user-images.githubusercontent.com/16327320/233618862-a48d3076-7e4e-4cc6-af55-796a38210c29.png" width="240px" alt="Settings"/><img src="https://github.com/egorantonov/sbg-enhanced/assets/16327320/ad4ce453-5a9d-4525-abdc-0cd7ffeb6ba8" width="240px" alt="Settings"/>
 
 <h2 align="center">Как установить</h2>
 
