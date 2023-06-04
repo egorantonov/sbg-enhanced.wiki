@@ -78,16 +78,6 @@ https://www.youtube.com/embed/zrz7pwRhkXY
 
 <h2 align="center">How to install</h2>
 
-### Android application (APK)
-
-Download and install Android app by [@Elektroplayer](https://github.com/Elektroplayer):
-
-[app-release.apk](https://github.com/Elektroplayer/sbg-apk/releases/latest/download/app-release.apk)
-
-This app also includes another userscript [Custom UI](https://github.com/nicko-v/sbg-cui) by [@nicko-v](https://github.com/nicko-v)
-
-***
-
 ### Android
 
 1. Install one of the browsers: 
@@ -107,6 +97,18 @@ This app also includes another userscript [Custom UI](https://github.com/nicko-v
 1. Refresh the game page, the script should run and make changes.
 
 The script is updated by clicking on `Last updated` in the script line on the `Installed Userscripts` tab or by selecting the script (checkbox on the left) and running the `Trigger Update` command
+
+***
+
+### Android application (APK)
+
+_Currently unstable, not recommended to use_
+
+Download and install Android app by [@Elektroplayer](https://github.com/Elektroplayer):
+
+[app-release.apk](https://github.com/Elektroplayer/sbg-apk/releases/latest/download/app-release.apk)
+
+<strike>This app also includes another userscript [Custom UI](https://github.com/nicko-v/sbg-cui) by [@nicko-v](https://github.com/nicko-v)</strike>
 
 ***
 
