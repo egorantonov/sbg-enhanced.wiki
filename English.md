@@ -27,6 +27,8 @@
 
 * Search and sort refs by name or distance
 * Custom themes: Ingress [REDACTED], Ingress Prime, Black & White
+* Compact mode
+* Zen mode for minimal distraction (hold `Attack` button)
 * Export/import game and user script settings
 * Interactive animations
 * High contrast: for a bright sunny day and battery saving for *OLED screen devices
