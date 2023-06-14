@@ -25,16 +25,18 @@
 
 <h2 align="center">Features</h2>
 
-* Search and sort refs by name or distance
-* Custom themes: Ingress [REDACTED], Ingress Prime, Black & White
-* Compact mode
-* Zen mode for minimal distraction (hold `Attack` button)
-* Export/import game and user script settings
-* Interactive animations
-* High contrast: for a bright sunny day and battery saving for *OLED screen devices
-* Adjustable line transparency
+* Search and sort refs by name or distance: `Inventory` > `References`
+* Custom themes: Ingress [REDACTED], Ingress Prime, Black & White (`Settings` > `Color Scheme`)
+* Compact mode: `Settings` > `Compact view`
+* Zen mode for minimal distraction: hold `Attack` button
+* Import/export game and user script settings: `Settings` > `Import/export settings`
+* Interactive animations: `Settings` > `Animations`
+* High contrast: for a bright sunny day and battery saving for *OLED screen devices (`Settings` > `High Contrast`)
+* Adjustable line transparency: `Settings` > `Lines opacity`
 * Compact draw, deploy and attack sliders
 * The "Discover" button shows the cooldown progress
+* Network connection test
+* Clear inventory: hold `Inventory` button (_works only with CUI installed_)
 
 <h2 align="center">Download</h2>
 
@@ -75,8 +77,8 @@ https://www.youtube.com/embed/zrz7pwRhkXY
 
 * Settings: high contrast, lines opacity, animations, custom themes, export/import
 
-<img src="https://user-images.githubusercontent.com/16327320/233618862-a48d3076-7e4e-4cc6-af55-796a38210c29.png" width="240px" alt="Settings"/>
-<img src="https://github.com/egorantonov/sbg-enhanced/assets/16327320/ad4ce453-5a9d-4525-abdc-0cd7ffeb6ba8" width="240px" alt="Settings"/>
+<img src="https://user-images.githubusercontent.com/16327320/233618862-a48d3076-7e4e-4cc6-af55-796a38210c29.png" width="240px" />
+<img src="https://github.com/egorantonov/sbg-enhanced/assets/16327320/ad4ce453-5a9d-4525-abdc-0cd7ffeb6ba8" width="240px" /><img src="https://github.com/egorantonov/sbg-enhanced/assets/16327320/88468d8c-1bef-4b35-b405-6494b7482ca8" width="240px" /><img src="https://github.com/egorantonov/sbg-enhanced/assets/16327320/8914f665-b549-4301-94d2-bd1cf6f0efaf" width="240px" /><img src="https://github.com/egorantonov/sbg-enhanced/assets/16327320/9f137332-2e16-44c4-a1f4-506e42fc32d8" width="240px" /><img src="https://github.com/egorantonov/sbg-enhanced/assets/16327320/f624282b-4497-4a29-aac2-9394e44a2a20" width="240px" />
 
 <h2 align="center">How to install</h2>
 
@@ -104,13 +106,11 @@ The script is updated by clicking on `Last updated` in the script line on the `I
 
 ### Android application (APK)
 
-_Currently unstable, not recommended to use_
-
 Download and install Android app by [@Elektroplayer](https://github.com/Elektroplayer):
 
 [app-release.apk](https://github.com/Elektroplayer/sbg-apk/releases/latest/download/app-release.apk)
 
-<strike>This app also includes another userscript [Custom UI](https://github.com/nicko-v/sbg-cui) by [@nicko-v](https://github.com/nicko-v)</strike>
+This app also includes another userscript [Custom UI](https://github.com/nicko-v/sbg-cui) by [@nicko-v](https://github.com/nicko-v)
 
 ***
 
