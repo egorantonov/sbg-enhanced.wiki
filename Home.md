@@ -36,7 +36,7 @@
 * Компактные слайдеры рисования, деплоя и атаки
 * Кнопка `Исследования` показывает прогресс охлаждения
 * Проверка сетевого подключения: `Настройки` > `Подключение` > `Показать`
-* Очистка инвентаря: удерживайте кнопку `Inventory` (работает только с установленным скриптом CUI)
+* Очистка инвентаря: удерживайте кнопку `Inventory` (работает только с установленным скриптом [Custom UI](https://github.com/nicko-v/sbg-cui))
 
 <h2 align="center">Скачать</h2>
 
@@ -106,13 +106,11 @@ https://www.youtube.com/embed/zrz7pwRhkXY
 
 ### Android приложение (APK)
 
-_Не рекомендуется к использованию на данный момент из-за нестабильности работы со скриптами_
-
 Скачайте и установите приложение Android от [@Elektroplayer](https://github.com/Elektroplayer):
 
 [app-release.apk](https://github.com/Elektroplayer/sbg-apk/releases/latest/download/app-release.apk)
 
-<strike>В состав приложения также входит пользовательский скрипт [Custom UI](https://github.com/nicko-v/sbg-cui) от [@nicko-v](https://github.com/nicko-v)</strike>
+В состав приложения также входит пользовательский скрипт [Custom UI](https://github.com/nicko-v/sbg-cui) от [@nicko-v](https://github.com/nicko-v)
 
 ***
 
