@@ -9,6 +9,7 @@
   <a href="https://github.com/egorantonov/sbg-enhanced/releases"><img src="https://img.shields.io/github/downloads/egorantonov/sbg-enhanced/latest/total?style=flat-square" /></a>
   <img src="https://img.shields.io/github/languages/top/egorantonov/sbg-enhanced?color=%23200bb20&style=flat-square" />  
   <a href="https://3d.sytes.net"><img src="https://img.shields.io/website?label=3d.sytes.net&style=flat-square&url=https%3A%2F%2F3d.sytes.net" /></a>
+  <a href="https://sbgx.pages.dev"><img src="https://img.shields.io/website?label=sbgx.pages.dev&style=flat-square&url=https%3A%2F%2Fsbgx.pages.dev/" /></a>
 </p>
 
 <p align="center">A custom script created to improve the interface of <a href="https://3d.sytes.net" target="_blank">&nbsp;&nbsp;<img src="https://3d.sytes.net/icons/icon_64.png" width="16px" /> The Simplest Browser Geoloc</a> game</p> 
@@ -36,7 +37,7 @@
 * Compact draw, deploy and attack sliders
 * The "Discover" button shows the cooldown progress
 * Network connection test
-* Clear inventory: hold `Inventory` button (_works only with CUI installed_)
+* Clear inventory: hold `Inventory` button (_works only with [Custom UI](https://github.com/nicko-v/sbg-cui/#the-simplest-browser-geoloc-custom-ui) installed_)
 
 <h2 align="center">Download</h2>
 
@@ -82,6 +83,21 @@ https://www.youtube.com/embed/zrz7pwRhkXY
 
 <h2 align="center">How to install</h2>
 
+### All Mobile Platforms (alternative web client)
+
+The easiest way to play is to use the alternative web client:
+
+[https://sbgx.pages.dev/](https://sbgx.pages.dev/)
+
+This web client already includes 2 userscripts (this one and [Custom UI](https://github.com/nicko-v/sbg-cui/#the-simplest-browser-geoloc-custom-ui)) and available in any browser, so you can install it as an application (e.g. in Google Chrome: `Site Menu` > `Install as application`)
+
+Known issues:
+- You can't login using Telegram (this web client is hosted under another domain)
+- The web client can't get the game's version (a couple of toast messages appear after launching)
+- The web client can't get AbsoluteOrientationSensor (the user's 'arrow' pictogram won't be rotating)
+
+***
+
 ### Android
 
 1. Install one of the browsers: 
@@ -111,6 +127,9 @@ Download and install Android app by [@Elektroplayer](https://github.com/Elektrop
 [app-release.apk](https://github.com/Elektroplayer/sbg-apk/releases/latest/download/app-release.apk)
 
 This app also includes another userscript [Custom UI](https://github.com/nicko-v/sbg-cui) by [@nicko-v](https://github.com/nicko-v)
+
+Known issues:
+- Import/export game and scripts settings doesn't work in APK due to missing permission
 
 ***
 
