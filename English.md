@@ -9,7 +9,6 @@
   <a href="https://github.com/egorantonov/sbg-enhanced/releases"><img src="https://img.shields.io/github/downloads/egorantonov/sbg-enhanced/latest/total?style=flat-square" /></a>
   <img src="https://img.shields.io/github/languages/top/egorantonov/sbg-enhanced?color=%23200bb20&style=flat-square" />  
   <a href="https://3d.sytes.net"><img src="https://img.shields.io/website?label=3d.sytes.net&style=flat-square&url=https%3A%2F%2F3d.sytes.net" /></a>
-  <a href="https://sbgx.pages.dev"><img src="https://img.shields.io/website?label=sbgx.pages.dev&style=flat-square&url=https%3A%2F%2Fsbgx.pages.dev/" /></a>
 </p>
 
 <p align="center">A custom script created to improve the interface of <a href="https://3d.sytes.net" target="_blank">&nbsp;&nbsp;<img src="https://3d.sytes.net/icons/icon_64.png" width="16px" /> The Simplest Browser Geoloc</a> game</p> 
@@ -82,21 +81,6 @@ https://www.youtube.com/embed/zrz7pwRhkXY
 <img src="https://github.com/egorantonov/sbg-enhanced/assets/16327320/ad4ce453-5a9d-4525-abdc-0cd7ffeb6ba8" width="240px" /><img src="https://github.com/egorantonov/sbg-enhanced/assets/16327320/88468d8c-1bef-4b35-b405-6494b7482ca8" width="240px" /><img src="https://github.com/egorantonov/sbg-enhanced/assets/16327320/8914f665-b549-4301-94d2-bd1cf6f0efaf" width="240px" /><img src="https://github.com/egorantonov/sbg-enhanced/assets/16327320/9f137332-2e16-44c4-a1f4-506e42fc32d8" width="240px" /><img src="https://github.com/egorantonov/sbg-enhanced/assets/16327320/f624282b-4497-4a29-aac2-9394e44a2a20" width="240px" />
 
 <h2 align="center">How to install</h2>
-
-### All Mobile Platforms (alternative web client)
-
-The easiest way to play is to use the alternative web client:
-
-[https://sbgx.pages.dev/](https://sbgx.pages.dev/)
-
-This web client already includes 2 userscripts (this one and [Custom UI](https://github.com/nicko-v/sbg-cui/#the-simplest-browser-geoloc-custom-ui)) and available in any browser, so you can install it as an application (e.g. in Google Chrome: `Site Menu` > `Install as application`)
-
-Known issues:
-- You can't login using Telegram (this web client is hosted under another domain)
-- The web client can't get the game's version (a couple of toast messages appear after launching)
-- The web client can't get AbsoluteOrientationSensor (the user's 'arrow' pictogram won't be rotating)
-
-***
 
 ### Android
 
