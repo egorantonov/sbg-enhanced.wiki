@@ -149,11 +149,7 @@ _Также файл можно скачать вручную по [ссылке
 1. После открытия окна с кодом скрипта повторно нажать `Install` (`Установить`). 
 1. Обновить страницу с игрой. Скрипт должен запуститься и внести изменения.
 
-
-
-
 ***
-
 
 > GitHub [@egorantonov](https://github.com/egorantonov) &nbsp;&middot;&nbsp;
 > Discord [EYEMVX#8650](https://discord.com/channels/@me)
