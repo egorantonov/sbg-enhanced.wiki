@@ -4,12 +4,11 @@
   <a href="https://github.com/egorantonov/sbg-enhanced/releases"><img src="https://img.shields.io/github/package-json/v/egorantonov/sbg-enhanced?color=20bb20&style=flat-square" /></a>
   <a href="https://github.com/egorantonov/sbg-enhanced/actions"><img src="https://img.shields.io/github/actions/workflow/status/egorantonov/sbg-enhanced/webpack.yml?style=flat-square" /></a>
   <a href="https://github.com/egorantonov/sbg-enhanced/releases"><img src="https://img.shields.io/github/v/release/egorantonov/sbg-enhanced?color=%2310dd10&include_prereleases&style=flat-square" /></a>
-  <a href="https://github.com/egorantonov/sbg-enhanced/releases"><img src="https://img.shields.io/github/release-date/egorantonov/sbg-enhanced?style=flat-square" /></a>
+  <a href="https://github.com/egorantonov/sbg-enhanced/releases/latest"><img src="https://img.shields.io/github/release-date/egorantonov/sbg-enhanced?style=flat-square" /></a>
   <a href="https://github.com/egorantonov/sbg-enhanced/releases"><img src="https://img.shields.io/github/downloads/egorantonov/sbg-enhanced/total?style=flat-square" /></a>
-  <a href="https://github.com/egorantonov/sbg-enhanced/releases"><img src="https://img.shields.io/github/downloads/egorantonov/sbg-enhanced/latest/total?style=flat-square" /></a>
+  <a href="https://github.com/egorantonov/sbg-enhanced/releases/latest"><img src="https://img.shields.io/github/downloads/egorantonov/sbg-enhanced/latest/total?style=flat-square" /></a>
   <img src="https://img.shields.io/github/languages/top/egorantonov/sbg-enhanced?color=%23200bb20&style=flat-square" />  
   <a href="https://3d.sytes.net"><img src="https://img.shields.io/website?label=3d.sytes.net&style=flat-square&url=https%3A%2F%2F3d.sytes.net" /></a>
-  <a href="https://sbgx.pages.dev"><img src="https://img.shields.io/website?label=sbgx.pages.dev&style=flat-square&url=https%3A%2F%2Fsbgx.pages.dev/" />
 </p>
 
 <p align="center">Пользовательский скрипт, созданный для улучшения интерфейса игры <a href="https://3d.sytes.net" target="_blank">&nbsp;&nbsp;<img src="https://3d.sytes.net/icons/icon_64.png" width="16px" /> The Simplest Browser Geoloc</a></p>
@@ -81,21 +80,6 @@ https://www.youtube.com/embed/zrz7pwRhkXY
 <img src="https://user-images.githubusercontent.com/16327320/233618862-a48d3076-7e4e-4cc6-af55-796a38210c29.png" width="240px" /><img src="https://github.com/egorantonov/sbg-enhanced/assets/16327320/ad4ce453-5a9d-4525-abdc-0cd7ffeb6ba8" width="240px" /><img src="https://github.com/egorantonov/sbg-enhanced/assets/16327320/88468d8c-1bef-4b35-b405-6494b7482ca8" width="240px" /><img src="https://github.com/egorantonov/sbg-enhanced/assets/16327320/8914f665-b549-4301-94d2-bd1cf6f0efaf" width="240px" /><img src="https://github.com/egorantonov/sbg-enhanced/assets/16327320/9f137332-2e16-44c4-a1f4-506e42fc32d8" width="240px" /><img src="https://github.com/egorantonov/sbg-enhanced/assets/16327320/f624282b-4497-4a29-aac2-9394e44a2a20" width="240px" />
 
 <h2 align="center">Как установить</h2>
-
-### Все мобильные платформы (Android, iOS, iPadOS)
-
-Самый простой способ игры - использовать альтернативный веб-клиент:
-
-**[https://sbgx.pages.dev/](https://sbgx.pages.dev/)**
-
-Этот веб-клиент уже включает в себя 2 скрипта (этот и [Custom UI](https://github.com/nicko-v/sbg-cui/#the-simplest-browser-geoloc-custom-ui)), работает во всех браузерах и может быть установлен как отдельное полноэкранное приложение (например, в Google Chrome: `Меню вкладки` > `Установить приложение`)
-
-Известные проблемы:
-- Залогиниться через Telegram нельзя (используется другой домен)
-- Невозможно получить версию игры (вылезет пару тостов при первом запуске)
-- Нет разрешений для AbsoluteOrientationSensor (указатель игрока не вращается)
-
-***
 
 ### Android
 
