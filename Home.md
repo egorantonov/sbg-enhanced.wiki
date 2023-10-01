@@ -150,4 +150,4 @@ _Также файл можно скачать вручную по [ссылке
 ***
 
 > GitHub [@egorantonov](https://github.com/egorantonov) &nbsp;&middot;&nbsp;
-> Discord [EYEMVX#8650](https://discord.com/channels/@me)
+> Discord [@EYEMVX](https://discord.com/channels/@me)
