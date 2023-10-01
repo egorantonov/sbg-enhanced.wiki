@@ -4,9 +4,9 @@
   <a href="https://github.com/egorantonov/sbg-enhanced/releases"><img src="https://img.shields.io/github/package-json/v/egorantonov/sbg-enhanced?color=20bb20&style=flat-square" /></a>
   <a href="https://github.com/egorantonov/sbg-enhanced/actions"><img src="https://img.shields.io/github/actions/workflow/status/egorantonov/sbg-enhanced/webpack.yml?style=flat-square" /></a>
   <a href="https://github.com/egorantonov/sbg-enhanced/releases"><img src="https://img.shields.io/github/v/release/egorantonov/sbg-enhanced?color=%2310dd10&include_prereleases&style=flat-square" /></a>
-  <a href="https://github.com/egorantonov/sbg-enhanced/releases"><img src="https://img.shields.io/github/release-date/egorantonov/sbg-enhanced?style=flat-square" /></a>
+  <a href="https://github.com/egorantonov/sbg-enhanced/releases/latest"><img src="https://img.shields.io/github/release-date/egorantonov/sbg-enhanced?style=flat-square" /></a>
   <a href="https://github.com/egorantonov/sbg-enhanced/releases"><img src="https://img.shields.io/github/downloads/egorantonov/sbg-enhanced/total?style=flat-square" /></a>
-  <a href="https://github.com/egorantonov/sbg-enhanced/releases"><img src="https://img.shields.io/github/downloads/egorantonov/sbg-enhanced/latest/total?style=flat-square" /></a>
+  <a href="https://github.com/egorantonov/sbg-enhanced/releases/latest"><img src="https://img.shields.io/github/downloads/egorantonov/sbg-enhanced/latest/total?style=flat-square" /></a>
   <img src="https://img.shields.io/github/languages/top/egorantonov/sbg-enhanced?color=%23200bb20&style=flat-square" />  
   <a href="https://3d.sytes.net"><img src="https://img.shields.io/website?label=3d.sytes.net&style=flat-square&url=https%3A%2F%2F3d.sytes.net" /></a>
 </p>
@@ -29,14 +29,14 @@
 * Custom themes: Ingress [REDACTED], Ingress Prime, Black & White (`Settings` > `Color Scheme`)
 * Compact mode: `Settings` > `Compact view`
 * Zen mode for minimal distraction: hold `Attack` button
-* Import/export game and user script settings: `Settings` > `Import/export settings`
+* Import/export/cloud sync of the game and user script settings: `Settings` > `Import/export settings`
 * Interactive animations: `Settings` > `Animations`
 * High contrast: for a bright sunny day and battery saving for *OLED screen devices (`Settings` > `High Contrast`)
 * Adjustable line transparency: `Settings` > `Lines opacity`
 * Compact draw, deploy and attack sliders
 * The "Discover" button shows the cooldown progress
 * Network connection test
-* Clear inventory: hold `Inventory` button (_works only with [Custom UI](https://github.com/nicko-v/sbg-cui/#the-simplest-browser-geoloc-custom-ui) installed_)
+* Quick inventory clean: hold `Inventory` button (_works only with [Custom UI](https://github.com/nicko-v/sbg-cui/#the-simplest-browser-geoloc-custom-ui) installed_)
 
 <h2 align="center">Download</h2>
 
@@ -106,11 +106,9 @@ The script is updated by clicking on `Last updated` in the script line on the `I
 
 ### Android application (APK)
 
-Download and install Android app by [@Elektroplayer](https://github.com/Elektroplayer):
+Download and install Android app:
 
-[app-release.apk](https://github.com/Elektroplayer/sbg-apk/releases/latest/download/app-release.apk)
-
-This app also includes another userscript [Custom UI](https://github.com/nicko-v/sbg-cui) by [@nicko-v](https://github.com/nicko-v)
+[Game's official Telegram channel](https://t.me/sbg_forum/91670/95835)
 
 Known issues:
 - Import/export game and scripts settings doesn't work in APK due to missing permission
@@ -157,4 +155,4 @@ The script is updated by clicking on the update button (the cloud icon with an a
 
 
 > GitHub [@egorantonov](https://github.com/egorantonov) &nbsp;&middot;&nbsp;
-> Discord [EYEMVX#8650](https://discord.com/channels/@me)
+> Discord [@EYEMVX](https://discord.com/channels/@me)
