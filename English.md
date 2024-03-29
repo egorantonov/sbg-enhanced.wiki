@@ -42,7 +42,7 @@
 
 Download, install and update the script in the [releases section](https://github.com/egorantonov/sbg-enhanced/releases/latest) or using direct link:
 
-[https://github.com/egorantonov/sbg-enhanced/releases/latest/download/index.js](https://github.com/egorantonov/sbg-enhanced/releases/latest/download/index.js)
+[https://github.com/egorantonov/sbg-enhanced/releases/latest/download/eui.user.js](https://github.com/egorantonov/sbg-enhanced/releases/latest/download/eui.user.js)
 
 <h2 align="center">What's new</h2>
 
@@ -95,7 +95,7 @@ https://www.youtube.com/embed/zrz7pwRhkXY
 1. Open Tampermonkey and click `Dashboard`
 1. Go to the `Utilities` tab
 1. Paste link to the script into the `Import from URL` field (`Импорт из URL`) <br/>
-  [`https://github.com/egorantonov/sbg-enhanced/releases/latest/download/index.js`](https://github.com/egorantonov/sbg-enhanced/releases/latest/download/index.js) <br/>
+  [`https://github.com/egorantonov/sbg-enhanced/releases/latest/download/eui.user.js`](https://github.com/egorantonov/sbg-enhanced/releases/latest/download/eui.user.js) <br/>
   then click `Install`
 1. Click `Install` again on the opened dialog window 
 1. Refresh the game page, the script should run and make changes.
@@ -122,8 +122,8 @@ Known issues:
 1. Using **Files** app create `Userscripts` folder inside `iPhone`/`iPad`
 1. Open **Userscripts** app, and select this folder (click `Set Userscripts Directory` button)
 1. Install [script loading command](https://www.icloud.com/shortcuts/d59d07eaa0e04d3fa70aeaa70b61da32)
-1. Run this command `Update SBG EUI`, the script will be downloaded and a message will be displayed (_version X.X.X_ loaded), the _index.js_ file should appear in the Userscripts folder<br/>
-_The file can also be downloaded manually [link](https://github.com/egorantonov/sbg-enhanced/releases/latest/download/index.js)_
+1. Run this command `Update SBG EUI`, the script will be downloaded and a message will be displayed (_version X.X.X_ loaded), the _eui.user.js_ file should appear in the Userscripts folder<br/>
+_The file can also be downloaded manually [link](https://github.com/egorantonov/sbg-enhanced/releases/latest/download/eui.user.js)_
 1. Open Safari, press the `aA` button on the left side of the address bar (or the extensions button on the right side)
 Click `Manage Extensions`, enable the Userscripts extension
 1. Press `aA` again in the address bar, the `Userscripts` item will appear in this menu
@@ -143,7 +143,7 @@ The script is updated by clicking on the update button (the cloud icon with an a
 1. Open Tampermonkey and click `Dashboard`
 1. Go to the `Utilities` tab
 1. Paste link to the script into the `Import from URL` field (`Импорт из URL`) <br/>
-  [`https://github.com/egorantonov/sbg-enhanced/releases/latest/download/index.js`](https://github.com/egorantonov/sbg-enhanced/releases/latest/download/index.js) <br/>
+  [`https://github.com/egorantonov/sbg-enhanced/releases/latest/download/eui.user.js`](https://github.com/egorantonov/sbg-enhanced/releases/latest/download/eui.user.js) <br/>
   then click `Install`
 1. Click `Install` again on the opened dialog window 
 1. Refresh the game page, the script should run and make changes.
